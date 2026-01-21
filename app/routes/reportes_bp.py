@@ -2,8 +2,7 @@ from flask import Blueprint, jsonify
 from app.extensions import db
 from app.models.producto import Producto
 from app.models.movimiento import Movimiento
-from sqlalchemy import func, desc # Importamos funciones SQL: SUM, COUNT, ORDER BY
-
+from sqlalchemy import func, desc 
 reportes_bp = Blueprint('reportes', __name__)
 
 
